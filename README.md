@@ -2,7 +2,7 @@
 
 A Windows companion for Microsoft Flight Simulator 2020 and 2024, and X-Plane 11 and 12. Plan a flight, follow the moving map, run checklists, review landings and stream flight data to OBS.
 
-**[Download Alpha 25 for Windows x64](https://github.com/Devinci297/SimFlightTab2-Releases/releases/download/v2.0.0-alpha.25/SimFlightTab2-2.0.0-alpha.25-win-x64.zip)** · [Release notes and checksums](https://github.com/Devinci297/SimFlightTab2-Releases/releases)
+**[Download Alpha 26 for Windows x64](https://github.com/Devinci297/SimFlightTab2-Releases/releases/download/v2.0.0-alpha.26/SimFlightTab2-2.0.0-alpha.26-win-x64.zip)** · [Release notes and checksums](https://github.com/Devinci297/SimFlightTab2-Releases/releases)
 
 ## Getting started
 
@@ -14,7 +14,13 @@ Select **Main Menu** in the sidebar to return to the launcher. Drag it to a pref
 
 ## Camera controls
 
-Open **Cameras → MSFS setup** on the simulator PC to choose FS Camera Studio or ChasePlane, match the shortcuts used by your add-on, enable them and save. For XP Camera Studio in X-Plane 12, load a flight with the plugin and the local Web API available on port 8086. The camera add-ons are separate installations.
+Load an MSFS flight and open **Cameras**. Run the camera add-on on the simulator PC. Update both PCs for a network setup.
+
+- **FS Camera Studio for MSFS 2024** reads saved aircraft profiles. Named views with a unique positive View ID can be recalled directly. Unnumbered views are listed with their buttons disabled.
+- **ChasePlane** loads the current aircraft’s views from the running add-on over its local interface. Select a view to recall it directly.
+- When both are available, use the provider buttons to switch. Keyboard shortcuts are optional. These integrations are in preview and need live simulator verification.
+
+For XP Camera Studio in X-Plane 12, load a flight with the plugin and the local Web API available on port 8086. The camera add-ons are separate installations.
 
 ## Using a second screen
 
