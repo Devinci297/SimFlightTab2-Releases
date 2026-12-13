@@ -2,7 +2,7 @@
 
 A Windows companion for Microsoft Flight Simulator 2020 and 2024, and X-Plane 11 and 12. Plan a flight, follow the moving map, run checklists, review landings and stream flight data to OBS.
 
-**[Download Alpha 23 for Windows x64](https://github.com/Devinci297/SimFlightTab2-Releases/releases/download/v2.0.0-alpha.23/SimFlightTab2-2.0.0-alpha.23-win-x64.zip)** · [Release notes and checksums](https://github.com/Devinci297/SimFlightTab2-Releases/releases)
+**[Download Alpha 24 for Windows x64](https://github.com/Devinci297/SimFlightTab2-Releases/releases/download/v2.0.0-alpha.24/SimFlightTab2-2.0.0-alpha.24-win-x64.zip)** · [Release notes and checksums](https://github.com/Devinci297/SimFlightTab2-Releases/releases)
 
 ## Getting started
 
@@ -10,9 +10,12 @@ A Windows companion for Microsoft Flight Simulator 2020 and 2024, and X-Plane 11
 2. Extract the entire folder and launch **SimFlightTab2.exe**. Keep the files together. Microsoft Edge WebView2 Runtime is required.
 3. For X-Plane, close the simulator and copy the bundled **XPlane/SimFlightTab2** folder into **Resources/plugins**. MSFS uses the bundled SimConnect library.
 
+Select **Main Menu** in the sidebar to return to the launcher. Drag it to a preferred position or focus it and use **Alt + ↑ / ↓**.
+
 ## Using a second screen
 
 - **Second Windows PC** — Run the same version on both computers. On the simulator PC, open **Settings → Simulator → Share this simulator** and start sharing. On the second PC, choose **Use another PC** and enter the address and code.
+- **GSX Pro** — Install GSX only on the simulator PC. If you see **GSX Pro package not found**, open **GSX → Choose GSX folder** in SimFlightTab on that PC and select **Addon Manager** or **fsdreamteam-gsx-pro**. The paired PC will retry automatically.
 - **iPad or browser** — Open **Settings → Connections** on the PC running the app, start sharing and scan the QR code.
 
 Use sharing only on a trusted private network. The ZIP includes a setup guide and third-party notices.
