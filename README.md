@@ -4,7 +4,7 @@ A Windows companion for Microsoft Flight Simulator 2020 and 2024, and X-Plane 11
 
 **[Download the latest Windows x64 installer](https://github.com/Devinci297/SimFlightTab2-Releases/releases/latest/download/SimFlightTab2-Setup-x64.exe)** · [Release notes and checksums](https://github.com/Devinci297/SimFlightTab2-Releases/releases)
 
-**Everything in Streaming is free**, including all 28 overlay templates, eight independent OBS outputs, Phase Director, custom themes, streaming hotkeys and all five landing popup designs. Try **Streaming → Overlay Studio → Presets → City pair** to show city names beneath airport codes. Refresh existing OBS browser sources once after updating.
+**Everything in Streaming is free**, including all 31 overlay templates, eight independent OBS outputs, Phase Director, custom themes, streaming hotkeys and all five landing popup designs. Try **Streaming → Overlay Studio → Presets → Christmas** for three animated designs, falling gifts and optional cruise music. Aircraft labels now use ICAO codes with manual overrides. Refresh existing OBS browser sources once after updating.
 
 ## Getting started
 
